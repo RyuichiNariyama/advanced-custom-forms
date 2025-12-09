@@ -178,7 +178,7 @@ Initial release.
 
 == Support ==
 
-For support, please visit our support forum or contact us at support@example.com
+For support, please visit our support forum or contact us at mail@nariyama.net
 
 == Credits ==
 
