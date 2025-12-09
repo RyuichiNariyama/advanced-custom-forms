@@ -1,0 +1,177 @@
+.acf-form-wrapper {
+    max-width: 600px;
+    margin: 20px auto;
+    padding: 30px;
+    background: #fff;
+    border-radius: 8px;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.acf-form-group {
+    margin-bottom: 20px;
+}
+
+.acf-form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+    color: #333;
+}
+
+.acf-form-group .required {
+    color: #e74c3c;
+    font-weight: bold;
+    font-size: 0.9em;
+    margin-left: 5px;
+}
+
+.acf-form-group input[type="text"],
+.acf-form-group input[type="email"],
+.acf-form-group select,
+.acf-form-group textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    font-size: 14px;
+    transition: border-color 0.3s;
+    box-sizing: border-box;
+}
+
+.acf-form-group input:focus,
+.acf-form-group select:focus,
+.acf-form-group textarea:focus {
+    outline: none;
+    border-color: #0073aa;
+}
+
+.acf-form-group.error input,
+.acf-form-group.error select,
+.acf-form-group.error textarea {
+    border-color: #e74c3c;
+}
+
+.acf-error-message {
+    display: none;
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px;
+}
+
+.acf-form-group.error .acf-error-message {
+    display: block;
+}
+
+.acf-radio-group,
+.acf-checkbox-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.acf-radio-label,
+.acf-checkbox-label {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.acf-radio-label input[type="radio"],
+.acf-checkbox-label input[type="checkbox"] {
+    width: auto;
+    margin: 0;
+}
+
+.acf-form-actions {
+    margin-top: 30px;
+    text-align: center;
+}
+
+.acf-btn {
+    padding: 12px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.acf-btn-confirm,
+.acf-btn-submit {
+    background-color: #0073aa;
+    color: #fff;
+}
+
+.acf-btn-confirm:hover,
+.acf-btn-submit:hover {
+    background-color: #005a87;
+}
+
+.acf-btn-back {
+    background-color: #ddd;
+    color: #333;
+    margin-right: 10px;
+}
+
+.acf-btn-back:hover {
+    background-color: #ccc;
+}
+
+.acf-confirm-content {
+    background: #f9f9f9;
+    padding: 20px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.acf-confirm-item {
+    margin-bottom: 15px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.acf-confirm-item:last-child {
+    border-bottom: none;
+}
+
+.acf-confirm-label {
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 5px;
+}
+
+.acf-confirm-value {
+    color: #333;
+    white-space: pre-wrap;
+}
+
+.acf-success-message {
+    text-align: center;
+    padding: 40px 20px;
+}
+
+.acf-success-message h3 {
+    color: #27ae60;
+    margin-bottom: 15px;
+}
+
+.acf-form-errors {
+    background: #fee;
+    border: 1px solid #e74c3c;
+    border-radius: 4px;
+    padding: 15px;
+    margin-bottom: 20px;
+    color: #c0392b;
+}
+
+.acf-loading {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Flatpickr カスタマイズ */
+.acf-datepicker {
+    cursor: pointer;
+}
